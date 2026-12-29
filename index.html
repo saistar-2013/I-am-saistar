@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SAI YASHWAN | Master Hacker</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050807;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Animated background */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+    radial-gradient(circle at 20% 20%, #003c2850, transparent 40%),
+    radial-gradient(circle at 80% 80%, #004d5550, transparent 40%);
+    z-index: -1;
+    animation: glow 6s infinite alternate;
+}
+
+@keyframes glow {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #07110feF;
+    border-bottom: 1px solid #00ff9950;
+}
+
+.logo {
+    color: #00ff99;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 18px;
+}
+
+.tag {
+    color: #00ff99;
+    border: 1px solid #00ff99;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        box-shadow: 0 0 20px #00ff9970;
+    }
+}
+
+.hero h1 {
+    font-size: clamp(38px, 8vw, 85px);
+    color: #00ff99;
+    text-shadow: 0 0 15px #00ff99;
+    animation: appear 1.5s ease;
+}
+
+.hero h2 {
+    margin-top: 15px;
+    font-size: clamp(18px, 4vw, 30px);
+    color: #d8fff0;
+}
+
+.hero p {
+    color: #9db8ac;
+    max-width: 600px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 14px 27px;
+    margin: 25px 7px 0;
+    background: #00ff99;
+    color: #00150d;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00ff99;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #00ff99;
+    color: #00ff99;
+}
+
+/* Sections */
+
+section {
+    padding: 85px 9%;
+    text-align: center;
+}
+
+section h2 {
+    color: #00ff99;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #a9beb4;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Skill cards */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #0c1914;
+    border: 1px solid #00ff9950;
+    border-radius: 14px;
+    padding: 25px;
+    width: 210px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00ff99;
+    box-shadow: 0 0 20px #00ff9925;
+}
+
+.card h3 {
+    color: #00ff99;
+    margin-bottom: 12px;
+}
+
+/* Terminal */
+
+.terminal {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: left;
+    background: #020604;
+    border: 1px solid #00ff99;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 0 25px #00ff9920;
+    font-family: monospace;
+    line-height: 2;
+}
+
+.terminal p {
+    color: #00ff99;
+}
+
+.cursor {
+    display: inline-block;
+    width: 8px;
+    height: 17px;
+    background: #00ff99;
+    animation: blink .7s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Footer */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #07110f;
+    color: #81958b;
+    border-top: 1px solid #00ff9930;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SAI YASHWAN ✦</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <div class="tag">
+        CYBERSECURITY ENTHUSIAST
+    </div>
+
+    <h1>SAI YASHWAN</h1>
+
+    <h2>MASTER HACKER ⚡</h2>
+
+    <p>
+        Welcome to my digital universe.
+        Exploring Python, Artificial Intelligence,
+        programming and ethical cybersecurity.
+        Learning today. Building tomorrow.
+    </p>
+
+    <div>
+        <a href="#about" class="btn">
+            EXPLORE MY WORLD
+        </a>
+
+        <a href="#projects" class="btn secondary">
+            MY PROJECTS
+        </a>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>WHO AM I?</h2>
+
+    <p>
+        I am Sai Yashwan, a technology enthusiast
+        and aspiring ethical hacker.
+
+        I am learning programming, cybersecurity,
+        artificial intelligence and software development.
+
+        My goal is to understand technology and
+        create useful innovations that make a difference.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>MY TECH WORLD</h2>
+
+    <p>My current learning journey</p>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>PYTHON</h3>
+            <p>Programming and logic</p>
+        </div>
+
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Website development</p>
+        </div>
+
+        <div class="card">
+            <h3>JAVASCRIPT</h3>
+            <p>Web interactivity</p>
+        </div>
+
+        <div class="card">
+            <h3>CYBERSECURITY</h3>
+            <p>Ethical security learning</p>
+        </div>
+
+        <div class="card">
+            <h3>ARTIFICIAL AI</h3>
+            <p>Exploring intelligent systems</p>
+        </div>
+
+        <div class="card">
+            <h3>UI / UX</h3>
+            <p>Creative interface design</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TERMINAL -->
+
+<section>
+
+    <h2>MY DIGITAL TERMINAL</h2>
+
+    <div class="terminal">
+
+        <p>SAI_YASHWAN@PORTFOLIO:~$ welcome</p>
+
+        <p>Initializing learning journey...</p>
+
+        <p>Loading creativity...</p>
+
+        <p>Loading programming skills...</p>
+
+        <p>System status: READY</p>
+
+        <p>Mission: BUILD THE FUTURE_</p>
+
+        <span class="cursor"></span>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>MY PROJECTS</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>PYTHON PROJECTS</h3>
+            <p>My programming experiments.</p>
+        </div>
+
+        <div class="card">
+            <h3>MY FIRST WEBSITE</h3>
+            <p>My personal web development project.</p>
+        </div>
+
+        <div class="card">
+            <h3>FUTURE AI</h3>
+            <p>My future artificial intelligence project.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VISION -->
+
+<section>
+
+    <h2>MY VISION</h2>
+
+    <p>
+        THINK BIG. LEARN MORE.
+        CREATE INNOVATIONS.
+        USE TECHNOLOGY RESPONSIBLY.
+    </p>
+
+    <a href="#home" class="btn">BACK TO TOP ↑</a>
+
+</section>
+
+<footer>
+
+    © 2026 SAI YASHWAN |
+    MASTER HACKER
+
+    <p>Built with passion and curiosity.</p>
+
+</footer>
+
+</body>
+</html>
